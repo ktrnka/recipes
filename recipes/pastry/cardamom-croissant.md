@@ -11,14 +11,15 @@ Inspired by Saint Bread's Cardamom Croissant. It's rectangular with the laminati
 
 I couldn't find any official name for this shape. The closest is the French brioche feuilletée, folded "en accordéon" (accordion-style), but that's an egg dough and this one has no egg.
 
-Makes: 10 (6 in a loaf pan, 4 in mini loaf wells), plus one from the trimmings
+Makes: about 10, depending on your pans. I got 6 from a loaf pan and 4 from a mini loaf pan, plus one from the trimmings
 
 What a great one is like:
 - Texture: Soft inside, a little crunch around the edges
 - Flavor: Sweet with cardamom
+- Layers: Pretty distinct from each other
 - Shape: Tall, with the layers facing up and a fairly level top
 
-It takes two days: laminate on day 1, chill overnight, then shape, proof, and bake on day 2.
+I did it over three days: made the dough and cold fermented it, then did the folds and chilled it overnight again, then shaped, proofed, and baked. In theory it could all be done in one day.
 
 ## Ingredients
 
@@ -51,7 +52,7 @@ This is less butter than the kouign amann (340g). It's about 30% of the dough we
 - 18g ground cardamom (3 tbsp)
 </div>
 
-This is for the inside, the bottoms, and dusting after baking. I'm not sure of the total: for the inside and bottoms I used some left over from another bake and didn't measure it. For the dusting I mixed 1/2 cup sugar with 2 tbsp cardamom and had a lot left over, so less might be fine.
+This is for the inside, the bottoms, and dusting after baking. It's probably more than you need. My guess is that I used a little less than 1/4 cup of the mixture for the pan bottoms and the inside. For the dusting I mixed 1/2 cup sugar with 2 tbsp cardamom and had a lot left over.
 
 ### Pans
 
@@ -60,9 +61,7 @@ This is for the inside, the bottoms, and dusting after baking. I'm not sure of t
 - Parchment
 </div>
 
-Pan sizes, measured from photos so approximate:
-- Loaf pan: 10.5 x 21 cm at the base
-- Mini loaf wells: 5.5 x 10.5 cm at the base, 6.5 x 11 cm at the rim, 3 cm deep
+I used a loaf pan and a mini loaf pan, but other pans should work. See [fitting it to your pans](#fitting-it-to-your-pans).
 
 <cook-mode-toggle></cook-mode-toggle>
 
@@ -72,46 +71,55 @@ Pan sizes, measured from photos so approximate:
 - Make the dough and cold ferment it
 
 ### Butter block
-- Shape into a 14.5 cm (5 3/4 inch) square. That keeps it as thick as the 7x7 inch block in the kouign amann
-- Dust the cardamom over the block
+- Form it into a square, about 17x17 cm. I used grated butter and dusted it with the cardamom before flattening, so the cardamom is a little mixed in
 
 See the [kouign amann tips](kouign-amann#tips) for handling the butter and cutting the dough.
 
 ### Folding
 - Roll the dough into a square that can include the butter square rotated 45 degrees, and fold it into a packet
-- 2 folds, chill 1 hour, then a 3rd fold. No sugar in the folds
-- Chill overnight. The finished dough was 965g
+- Do 3 folds, with no sugar in them. Refrigerate after forming the packet and between folds. I did 15-30 min each time, but the exact time doesn't matter so long as there's no risk of melting the butter and the gluten has time to relax
+- Chill overnight
 
 ### Shaping
 - Butter the pans, then line with parchment
-- Split the dough into 540g for the loaf pan and 425g for the mini wells
-- Roll each to about 5 mm thick, trim, and cut into strips (see the table). I checked the thickness against a chopstick I'd measured
-- Sprinkle cardamom sugar on one side of each strip, and some for the bottoms of the pastries
-- Fold back and forth every 5 cm, like an accordion. Do it on the table, not in the pan
-- Stand each piece on its cut edge in the pan so the layers face up. In the loaf pan, put folded parchment dividers between the pieces
-- Coil up the trimmings and bake them in a spare well
-
-| | Loaf pan | Mini loaf wells |
-|---|---|---|
-| Pieces | 6 (2 x 3) | 4 |
-| Roll to | 32 x 28 cm | 22 x 32 cm |
-| Trim to | 30 x 26 cm | 20 x 30 cm |
-| Strip | 5 x 26 cm | 5 x 30 cm |
-| Folds, 5 cm each | 5 | 6 |
-| Weight each | ~73g | ~84g |
-
-These are the sizes I planned. I didn't note the actual strip sizes.
+- Sprinkle some cardamom sugar in the bottom of the pans
+- Work out your strip size and number of folds ([how](#fitting-it-to-your-pans)). Mine were 5 cm wide with a fold every 5 cm
+- Roll the dough to about 5 mm thick, trim the edges, and cut it into strips. I checked the thickness against a chopstick I'd measured
+- Sprinkle cardamom sugar on one side of each strip
+- Make a single crease down the middle of the strip, along its length, then let it settle back down. The crease makes it easier to fold into a U shape in the next step
+- Work the waves like an accordion, starting from one end. That way you can use both hands to get each new fold tight, then hold it tight. My worst results came from folding in two first from the middle
+- Do the folding on the table, not in the pan
+- Stand each piece on its cut edge in the pan so the layers face up. If there's more than one piece in a pan, put folded parchment dividers between them
+- Do whatever you like with the trimmings. I like to coil them up and bake them too
 
 ### Proofing and baking
-- Proof on the counter about 3 hr 40 min. My apartment was around 68-70°F
+- Proof on the counter 3-4 hours. My apartment was around 68-70°F
 - Bake at 350°F for up to 40 min, rotating the pans at 20 min. I put them in when the oven thermometer near the front read about 325-335°F
 - Cool about 2 min on a rack, then toss in cardamom sugar. It sticks without any added butter
 
-## Sizing for other pans
-- Strip width sets the height, because the strip stands on its edge
-- Fold length sets the width. 5 cm fits both of my pans
-- Leave room along the length of the pan. The folds spread mostly in that direction
-- At 5 mm thick, the area in cm2 is about the weight in grams x 1.8
+## Fitting it to your pans
+1. **Split the pan into spaces**, one per piece. A mini loaf well is one space. I split my loaf pan into 6, 2 across and 3 along
+2. **Fold length = the width of the space**, or slightly less
+3. **Strip width = how tall you want it**, because the strip stands on its edge
+4. **Number of folds** depends on how long the space is. Leave room, because the folds spread mostly in that direction. 5 folds in a 7 cm space worked better for me than 6 folds in a 10.5 cm well, which was already full before proofing
+5. **Strip length = number of folds x fold length**
+6. **Roll out** a rectangle that fits all your strips, plus about 2 cm each way for trimming
+7. **Dough weight**: at 5 mm thick, it's about the rolled area in cm2 divided by 1.8, plus a little extra. The full recipe makes about 965g
+
+What I did, using the full recipe:
+
+| | Loaf pan | Mini loaf pan |
+|---|---|---|
+| Pan size (approximate) | 10.5 x 21 cm | 5.5 x 10.5 cm per well, 3 cm deep |
+| Pieces | 6 (2 x 3) | 4, one per well |
+| Space per piece | 5.25 x 7 cm | 5.5 x 10.5 cm |
+| Fold length | 5 cm | 5 cm |
+| Folds | 5 | 6 |
+| Strip | 5 x 26 cm | 5 x 30 cm |
+| Roll to | 32 x 28 cm | 22 x 32 cm |
+| Trim to | 30 x 26 cm | 20 x 30 cm |
+| Dough | 540g | 425g |
+| Weight per piece | ~73g | ~84g |
 
 ## Attempts
 
@@ -143,39 +151,36 @@ This estimate worked pretty well BUT it's definitely imperfect.
 
 ### December 2026
 Changes from attempt 1:
-- Less butter (226g instead of 340g), with cardamom dusted over the butter block
+- Less butter (226g instead of 340g), with cardamom in the butter block
 - Unsalted butter, by accident
 - 3 folds, with no sugar in them
-- 5 cm strips standing on their edge, not folded in half
+- 5 cm strips standing on their edge, creased down the middle but not folded in half
 - Made some in a loaf pan
 - Tossed in cardamom sugar after baking
-
-Timing: laminated Dec 27 and chilled overnight. On Dec 28, shaped 10:15-11:00 am, proofed until about 2:40 pm, out of the oven about 3:20 pm.
 
 They turned out great, though not quite the shape I was going for.
 
 Went well
 - Right texture: soft inside, a little crunch around the edges, sweet with cardamom
-- The loaf pan pieces looked closer to Saint Bread's than the mini well ones
+- The loaf pan pieces looked closer to Saint Bread's than the mini loaf pan ones
 - Folded parchment dividers kept the loaf pan pieces apart
 
 Not so well
 - The tops were wavier than Saint Bread's
 - One loaf pan piece was folded unevenly, and it opened up and flopped over in the oven
-- The mini well pieces came out long, because the folds already filled the well when shaped
+- The mini loaf pan pieces came out long, because the folds already filled the well when shaped
 
 The recipe above is this one.
 
 ## Next time
 Change one or two of these at a time:
-- Fold more precisely, so each piece fits snugly in its space
+- Fold more precisely, so each piece fits snugly in its space. I'm considering whether I could make some kind of shim to help
+- Maybe try 2 folds instead of 3 (Claude's suggestion). Saint Bread's looks like it has about 5-8 thick, separate layers per strip. 2 letter folds make 9 butter layers and 3 make 27. The risk is more butter leaking
 - Maybe use less yeast? Untested: halving it definitely helped the [frøsnapper](frosnappers#keeping-the-shape) hold its shape, but this dough is already pretty low (0.7% of the flour weight)
 
-Suggestions from Claude that I haven't tried:
-- 2 folds instead of 3. Saint Bread's looks like it has about 5-8 thick, separate layers per strip. 2 letter folds make 9 butter layers and 3 make 27. The risk is more butter leaking
-- Mark the strip every 5 cm and chill it for 10 min before folding
+Other suggestions from Claude that I haven't tried:
 - Press the tops level once the pieces are in the pan
-- Proof until the folds touch. There were still gaps after 3 hr 40 min
+- Proof until the folds touch. There were still gaps after 3-4 hours
 
 ## References
 Looked at for sizing, not followed:
