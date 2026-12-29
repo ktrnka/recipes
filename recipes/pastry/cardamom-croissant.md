@@ -7,7 +7,9 @@ kind: recipe
 # Cardamom croissant
 Inspired by Saint Bread's Cardamom Croissant. It's rectangular with the lamination layers pointed upwards in a wavy pattern.
 
-<img src="../img/st_bread_cardamom_croissant.jpg" alt="Saint Bread Cardamom Croissant" width="300"/>
+<img src="../img/cardamom_croissant_dec_2026.jpg" alt="My cardamom croissant, December 2026" height="240"/> <img src="../img/st_bread_cardamom_croissant.jpg" alt="Saint Bread's cardamom croissant" height="240"/>
+
+Mine (December 2026) on the left, Saint Bread's on the right.
 
 I couldn't find any official name for this shape. The closest is the French brioche feuilletée, folded "en accordéon" (accordion-style), but that's an egg dough and this one has no egg.
 
