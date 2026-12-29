@@ -94,7 +94,7 @@ See the [kouign amann tips](kouign-amann#tips) for handling the butter and cutti
 
 ### Proofing and baking
 - Proof on the counter 3-4 hours. My apartment was around 68-70°F
-- Bake at 350°F for up to 40 min, rotating the pans at 20 min. I put them in when the oven thermometer near the front read about 325-335°F
+- Bake at 350°F for about 40 min, rotating the pans at 20 min. Give a loaf pan with several pieces packed in about 5 min more; mine were a little underdone at 40. I put them in when the oven thermometer near the front read about 325-335°F
 - Cool about 2 min on a rack, then toss in cardamom sugar. It sticks without any added butter
 
 ## Fitting it to your pans
@@ -162,12 +162,15 @@ They turned out great, though not quite the shape I was going for.
 
 Went well
 - Right texture: soft inside, a little crunch around the edges, sweet with cardamom
-- The loaf pan pieces looked closer to Saint Bread's than the mini loaf pan ones
+- The amount of butter was really good, I wouldn't go higher or lower. No leakage
+- The loaf pan pieces looked closer to Saint Bread's than the mini loaf pan ones. I'd guess the best ones were where I got the folds tighter and the piece fit snugly in its space
+- Didn't notice the sugar affecting the rise, unlike attempt 1
 - Folded parchment dividers kept the loaf pan pieces apart
 
 Not so well
 - The tops were wavier than Saint Bread's
 - One loaf pan piece was folded unevenly, and it opened up and flopped over in the oven
+- The loaf pan pieces should've baked a bit longer, perhaps another 5 min
 - The mini loaf pan pieces came out long, because the folds already filled the well when shaped
 
 The recipe above is this one.
@@ -177,6 +180,7 @@ Change one or two of these at a time:
 - Fold more precisely, so each piece fits snugly in its space. I'm considering whether I could make some kind of shim to help
 - Maybe try 2 folds instead of 3 (Claude's suggestion). Saint Bread's looks like it has about 5-8 thick, separate layers per strip. 2 letter folds make 9 butter layers and 3 make 27. The risk is more butter leaking
 - Maybe use less yeast? Untested: halving it definitely helped the [frøsnapper](frosnappers#keeping-the-shape) hold its shape, but this dough is already pretty low (0.7% of the flour weight)
+- Maybe skip the cardamom in the butter. I couldn't tell if it added anything because the sugar coating got on all sides, and I'd guess it's subtle
 
 Other suggestions from Claude that I haven't tried:
 - Press the tops level once the pieces are in the pan
