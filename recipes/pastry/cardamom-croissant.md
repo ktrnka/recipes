@@ -7,9 +7,11 @@ kind: recipe
 # Cardamom croissant
 Inspired by Saint Bread's Cardamom Croissant. It's rectangular with the lamination layers pointed upwards in a wavy pattern.
 
-<img src="../img/st_bread_cardamom_croissant.jpg" alt="Saint Bread Cardamom Croissant" width="300"/>
+<img src="../img/cardamom_croissant_dec_2026.jpg" alt="My cardamom croissant, December 2026" height="240"/> <img src="../img/st_bread_cardamom_croissant.jpg" alt="Saint Bread's cardamom croissant" height="240"/>
 
-I couldn't find any official name for this shape. The closest is the French brioche feuilletée, folded "en accordéon" (accordion-style), but that's an egg dough and this one has no egg.
+Mine (December 2026) on the left, Saint Bread's on the right.
+
+I think the usual name for this shape is brioche feuilletée, folded "en accordéon" (accordion-style). This one isn't brioche, but the shape is the same.
 
 Makes: about 10, depending on your pans. I got 6 from a loaf pan and 4 from a mini loaf pan, plus one from the trimmings
 
@@ -101,7 +103,11 @@ See the [kouign amann tips](kouign-amann#tips) for handling the butter and cutti
 1. **Split the pan into spaces**, one per piece. A mini loaf well is one space. I split my loaf pan into 6, 2 across and 3 along
 2. **Fold length = the width of the space**, or slightly less
 3. **Strip width = twice how tall you want it**, because the strip gets folded in half into a U. My 5 cm strips started about 2.5 cm tall
-4. **Number of folds** depends on how long the space is. Leave room, because the folds spread mostly in that direction. 5 folds in a 7 cm space worked better for me than 6 folds in a 10.5 cm well, which was already full before proofing
+4. **Number of folds = length of the space / how thick each fold ends up**
+    - Dough thickness: 0.5 cm -> folded in half = 1 cm -> with 50% rise = 1.5 cm per fold
+    - Loaf pan: 7 cm / 1.5 cm = 4-5 folds. I did 5
+    - Mini loaf pan: 10.5 cm / 1.5 cm = 7 folds. I did 6, so I could've fit one more
+    - The 50% is a rough guess. With the folds I did, they needed about 40% to fill the loaf pan spaces and 75% to fill the wells
 5. **Strip length = number of folds x fold length**
 6. **Roll out** a rectangle that fits all your strips, plus about 2 cm each way for trimming
 7. **Dough weight**: at 5 mm thick, it's about the rolled area in cm2 divided by 1.8, plus a little extra. The full recipe makes about 965g
@@ -171,7 +177,7 @@ Not so well
 - The tops were wavier than Saint Bread's
 - One loaf pan piece was folded unevenly, and it opened up and flopped over in the oven
 - The loaf pan pieces should've baked a bit longer, perhaps another 5 min
-- The mini loaf pan pieces came out long, because the folds already filled the well when shaped
+- The mini loaf pan pieces came out long, because the wells are too long for this shape. No amount of shaping can fix that
 
 The recipe above is this one.
 
@@ -179,6 +185,9 @@ The recipe above is this one.
 - Skip the U shape. Stand a single layer of the strip on its cut edge, so there are cut edges on both the top and bottom. The lamination is clear on the bottom of Saint Bread's, so they can't be folding it like I did, and it would explain why their waves don't spread as much. 
 - Fold more precisely, so each piece fits snugly in its space. I think skipping the U shape will make this much easier
 - Proof longer if I have the time, until they fit more snugly pre-bake.
+- Maybe try loose aluminum mini loaf pans. They're the same size as my mini loaf wells but with higher walls, which should help them hold their shape if they grow taller. Before, a single pastry that size was far too heavy, but they're much lighter now
+- Maybe roll to 3-4 mm instead of 5 mm. I like the height of the loaf pan ones, and thinner dough would keep the weight down
+- I may need more yeast to keep them light as I keep adjusting
 
 ## References
 Looked at for sizing, not followed:
