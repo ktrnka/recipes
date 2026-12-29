@@ -50,4 +50,4 @@ Adapted from [Claire Saffitz](https://www.youtube.com/watch?v=Mb9OBQhWucA)
 - You can freeze the cooked kouignettes in little bags and reheat at 325-350 for 8-12 min
 
 ## Variations
-- [Cardamom croissant](cardamom-croissant): same dough, folded into a wavy rectangle with cardamom sugar
+- [Cardamom croissant](cardamom-croissant): same dough with less butter, folded into a wavy rectangle with cardamom sugar
