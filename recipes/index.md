@@ -43,6 +43,7 @@ Pages marked <span class="badge">notes</span> are attempt notes rather than a re
 **Tools:** [Bread Calculator](/recipes/bread/calculator)
 
 ## Pastry
+- [Cardamom croissant](/recipes/pastry/cardamom-croissant)
 - [Chocolate croissants](/recipes/pastry/chocolate-croissants) <span class="badge">notes</span>
 - [Choux](/recipes/pastry/choux)
 - [Cinnamon rolls](/recipes/pastry/cinnamon-rolls) <span class="badge">notes</span>
