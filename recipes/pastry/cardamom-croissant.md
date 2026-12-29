@@ -7,9 +7,7 @@ kind: recipe
 # Cardamom croissant
 Inspired by Saint Bread's Cardamom Croissant. It's rectangular with the lamination layers pointed upwards in a wavy pattern.
 
-<img src="../img/cardamom_croissant_dec_2026.jpg" alt="My cardamom croissant, December 2026" height="240"/> <img src="../img/st_bread_cardamom_croissant.jpg" alt="Saint Bread's cardamom croissant" height="240"/>
-
-Mine (December 2026) on the left, Saint Bread's on the right.
+<img src="../img/st_bread_cardamom_croissant.jpg" alt="Saint Bread Cardamom Croissant" width="300"/>
 
 I couldn't find any official name for this shape. The closest is the French brioche feuilletée, folded "en accordéon" (accordion-style), but that's an egg dough and this one has no egg.
 
@@ -73,7 +71,7 @@ I used a loaf pan and a mini loaf pan, but other pans should work. See [fitting 
 - Make the dough and cold ferment it
 
 ### Butter block
-- Form it into a square, about 17x17 cm. I used grated butter and dusted it with the cardamom before flattening, so the cardamom is a little mixed in
+- Form it into a square, about 17x17 cm. I used grated butter and dusted it with the cardamom before flattening. I'm not certain that mixing in cardamom is important here. Also, there are many ways to form a butter block you don't need to grate butter for it.
 
 See the [kouign amann tips](kouign-amann#tips) for handling the butter and cutting the dough.
 
@@ -178,18 +176,9 @@ Not so well
 The recipe above is this one.
 
 ## Next time
-Change one or two of these at a time:
-- Skip the U shape. Stand a single layer of the strip on its cut edge, so there are cut edges on both the top and bottom. The lamination is clear on the bottom of Saint Bread's, so they can't be folding it like I did, and it would explain why their waves don't spread as much. Butter could leak out the bottom, but that's less of a risk now that there's less butter
-    - Starting sizes, estimated from photos of Saint Bread's and untested. All are 5 mm thick with 8 folds of 5 cm each:
-        - Mini loaf pan: 4 x 40 cm strips, one per well, ~89g each. They're narrower because the wells are only 3 cm deep and a single layer stands taller than the U shape
-        - Loaf pan: 5 x 40 cm strips, 4 pieces (2 x 2) instead of 6, ~111g each
-- Fold more precisely, so each piece fits snugly in its space. I'm considering whether I could make some kind of shim to help
-- Maybe use less yeast? Untested: halving it definitely helped the [frøsnapper](frosnappers#keeping-the-shape) hold its shape, but this dough is already pretty low (0.7% of the flour weight)
-- Maybe skip the cardamom in the butter. I couldn't tell if it added anything because the sugar coating got on all sides, and I'd guess it's subtle
-- Saint Bread's dough has tiny brown specks that look to me like some wheat flour
-
-Another suggestion from Claude that I haven't tried:
-- Proof until the folds touch. There were still gaps after 3-4 hours
+- Skip the U shape. Stand a single layer of the strip on its cut edge, so there are cut edges on both the top and bottom. The lamination is clear on the bottom of Saint Bread's, so they can't be folding it like I did, and it would explain why their waves don't spread as much. 
+- Fold more precisely, so each piece fits snugly in its space. I think skipping the U shape will make this much easier
+- Proof longer if I have the time, until they fit more snugly pre-bake.
 
 ## References
 Looked at for sizing, not followed:
