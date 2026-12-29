@@ -17,7 +17,7 @@ What a great one is like:
 - Texture: Soft inside, a little crunch around the edges
 - Flavor: Sweet with cardamom
 - Layers: Pretty distinct from each other
-- Shape: Tall, with the layers facing up and a fairly level top
+- Shape: Tall, with the layers facing up in waves
 
 I did it over three days: made the dough and cold fermented it, then did the folds and chilled it overnight again, then shaped, proofed, and baked. In theory it could all be done in one day.
 
@@ -86,10 +86,10 @@ See the [kouign amann tips](kouign-amann#tips) for handling the butter and cutti
 - Work out your strip size and number of folds ([how](#fitting-it-to-your-pans)). Mine were 5 cm wide with a fold every 5 cm
 - Roll the dough to about 5 mm thick, trim the edges, and cut it into strips. I checked the thickness against a chopstick I'd measured
 - Sprinkle cardamom sugar on one side of each strip
-- Make a single crease down the middle of the strip, along its length, then let it settle back down. The crease makes it easier to fold into a U shape in the next step
+- Make a single crease down the middle of the strip, along its length, then let it settle back down. In the next step the strip gets folded in half along that crease into a U shape, with both cut edges facing up
 - Work the waves like an accordion, starting from one end. That way you can use both hands to get each new fold tight, then hold it tight. My worst results came from folding in two first from the middle
 - Do the folding on the table, not in the pan
-- Stand each piece on its cut edge in the pan so the layers face up. If there's more than one piece in a pan, put folded parchment dividers between them
+- Put each piece in the pan with the cut edges facing up and the crease at the bottom. If there's more than one piece in a pan, put folded parchment dividers between them
 - Do whatever you like with the trimmings. I like to coil them up and bake them too
 
 ### Proofing and baking
@@ -100,7 +100,7 @@ See the [kouign amann tips](kouign-amann#tips) for handling the butter and cutti
 ## Fitting it to your pans
 1. **Split the pan into spaces**, one per piece. A mini loaf well is one space. I split my loaf pan into 6, 2 across and 3 along
 2. **Fold length = the width of the space**, or slightly less
-3. **Strip width = how tall you want it**, because the strip stands on its edge
+3. **Strip width = twice how tall you want it**, because the strip gets folded in half into a U. My 5 cm strips started about 2.5 cm tall
 4. **Number of folds** depends on how long the space is. Leave room, because the folds spread mostly in that direction. 5 folds in a 7 cm space worked better for me than 6 folds in a 10.5 cm well, which was already full before proofing
 5. **Strip length = number of folds x fold length**
 6. **Roll out** a rectangle that fits all your strips, plus about 2 cm each way for trimming
@@ -154,7 +154,7 @@ Changes from attempt 1:
 - Less butter (226g instead of 340g), with cardamom in the butter block
 - Unsalted butter, by accident
 - 3 folds, with no sugar in them
-- 5 cm strips standing on their edge, creased down the middle but not folded in half
+- 5 cm strips instead of 6 cm, still folded in half lengthwise (the U shape)
 - Made some in a loaf pan
 - Tossed in cardamom sugar after baking
 
@@ -177,13 +177,16 @@ The recipe above is this one.
 
 ## Next time
 Change one or two of these at a time:
+- Skip the U shape. Stand a single layer of the strip on its cut edge, so there are cut edges on both the top and bottom. The lamination is clear on the bottom of Saint Bread's, so they can't be folding it like I did, and it would explain why their waves don't spread as much. Butter could leak out the bottom, but that's less of a risk now that there's less butter
+    - Starting sizes, estimated from photos of Saint Bread's and untested. All are 5 mm thick with 8 folds of 5 cm each:
+        - Mini loaf pan: 4 x 40 cm strips, one per well, ~89g each. They're narrower because the wells are only 3 cm deep and a single layer stands taller than the U shape
+        - Loaf pan: 5 x 40 cm strips, 4 pieces (2 x 2) instead of 6, ~111g each
 - Fold more precisely, so each piece fits snugly in its space. I'm considering whether I could make some kind of shim to help
-- Maybe try 2 folds instead of 3 (Claude's suggestion). Saint Bread's looks like it has about 5-8 thick, separate layers per strip. 2 letter folds make 9 butter layers and 3 make 27. The risk is more butter leaking
 - Maybe use less yeast? Untested: halving it definitely helped the [frøsnapper](frosnappers#keeping-the-shape) hold its shape, but this dough is already pretty low (0.7% of the flour weight)
 - Maybe skip the cardamom in the butter. I couldn't tell if it added anything because the sugar coating got on all sides, and I'd guess it's subtle
+- Saint Bread's dough has tiny brown specks that look to me like some wheat flour
 
-Other suggestions from Claude that I haven't tried:
-- Press the tops level once the pieces are in the pan
+Another suggestion from Claude that I haven't tried:
 - Proof until the folds touch. There were still gaps after 3-4 hours
 
 ## References
